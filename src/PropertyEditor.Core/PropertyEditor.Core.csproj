@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>PropertyEditor.Core</AssemblyName></PropertyGroup>
+  <ItemGroup><Reference Include="System.Runtime.Serialization" /></ItemGroup>
+</Project>

@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PropertyEditor.Core", "src\PropertyEditor.Core\PropertyEditor.Core.csproj", "{2F9F6A52-7258-4F7F-B8E1-EC3B5F998B20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PropertyEditor.Wpf", "src\PropertyEditor.Wpf\PropertyEditor.Wpf.csproj", "{C5F9F1A2-8E62-4C8B-8B6C-29A5B72B465D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PropertyEditor.Demo", "src\PropertyEditor.Demo\PropertyEditor.Demo.csproj", "{0F2E8E73-73BB-4B47-A522-8A744A4AEB3D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2F9F6A52-7258-4F7F-B8E1-EC3B5F998B20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F9F6A52-7258-4F7F-B8E1-EC3B5F998B20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F9F6A52-7258-4F7F-B8E1-EC3B5F998B20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F9F6A52-7258-4F7F-B8E1-EC3B5F998B20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5F9F1A2-8E62-4C8B-8B6C-29A5B72B465D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5F9F1A2-8E62-4C8B-8B6C-29A5B72B465D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5F9F1A2-8E62-4C8B-8B6C-29A5B72B465D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5F9F1A2-8E62-4C8B-8B6C-29A5B72B465D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0F2E8E73-73BB-4B47-A522-8A744A4AEB3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F2E8E73-73BB-4B47-A522-8A744A4AEB3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F2E8E73-73BB-4B47-A522-8A744A4AEB3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F2E8E73-73BB-4B47-A522-8A744A4AEB3D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

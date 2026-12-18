@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup><OutputType>WinExe</OutputType><UseWPF>true</UseWPF><AssemblyName>PropertyEditor.Demo</AssemblyName><RootNamespace>PropertyEditor.Demo</RootNamespace><ApplicationIcon /></PropertyGroup>
+  <ItemGroup><ProjectReference Include="..\PropertyEditor.Core\PropertyEditor.Core.csproj" /><ProjectReference Include="..\PropertyEditor.Wpf\PropertyEditor.Wpf.csproj" /></ItemGroup>
+</Project>

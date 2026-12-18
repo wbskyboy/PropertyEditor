@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><UseWPF>true</UseWPF><AssemblyName>PropertyEditor.Wpf</AssemblyName></PropertyGroup>
+  <ItemGroup><ProjectReference Include="..\PropertyEditor.Core\PropertyEditor.Core.csproj" /></ItemGroup>
+</Project>
